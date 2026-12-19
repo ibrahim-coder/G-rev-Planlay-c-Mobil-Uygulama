@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "planim",
+    "slug": "planim",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.ibrahimaydemir.planim"
+    },
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "bb8f38f7-1f75-4e29-91e8-c1fdd0ec2ea5"
+      }
+    },
+    "owner": "ibrahimaydemir"
+  }
+}
