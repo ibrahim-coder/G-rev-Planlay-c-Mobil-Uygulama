@@ -23,7 +23,7 @@ React Native ve Expo ile yazıldı. Android için hazırlandı, iOS'ta da çalı
 Gereksinimler: [Node.js](https://nodejs.org) ve telefonda [Expo Go](https://expo.dev/go) uygulaması.
 
 ```bash
-git clone <bu-reponun-adresi>
+git clone https://github.com/ibrahim-coder/G-rev-Planlay-c-Mobil-Uygulama
 cd planim
 npm install
 npx expo start
@@ -100,6 +100,3 @@ Bilinen sınırlamalar:
 
 Tüm uygulama tek dosyada, `App.js` içinde yer alır: veri saklama, bildirim planlama ve üç ekran (Bugün, Hafta, Görevler).
 
-## Lisans
-
-Lisans eklemek için repoya bir `LICENSE` dosyası koy (örneğin MIT) ve burayı güncelle.
